@@ -18,7 +18,11 @@ I'm currently looking for junior opportunities in software/backend development, 
 ---
  
 ## 📂 Featured Projects
- 
+
+### 🌐 [Portfolio Website](https://github.com/IoannisTzor/portfolio) · [Live Demo](https://portfolio-h2r9.onrender.com)
+A full stack portfolio website built with Flask and PostgreSQL. Features dynamic project pages served from a database, a JavaScript skills filter, a contact form, and a password-protected admin panel for managing content. Deployed on Render.
+> Python · Flask · PostgreSQL · SQLAlchemy · JavaScript · Render
+
 ### 📅 [Scheduler App](https://github.com/IoannisTzor/Scheduler-App)
 A full-featured native Android calendar app I built because my university's system didn't cut it. Supports recurring events, project tracking with importance/difficulty ratings, reminders that survive device reboots, and three calendar views (monthly, weekly, daily). Includes 14 unit tests.
 > Java · Android · AlarmManager · JSON persistence
